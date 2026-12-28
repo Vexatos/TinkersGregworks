@@ -123,6 +123,7 @@ public class TGregworks {
 
 	@EventHandler
 	public void init(FMLInitializationEvent event) {
+		proxy.registerNetwork();
 		proxy.addToolRenderMappings();
 		registry.registerFluids();
 		proxy.registerRenderers();
